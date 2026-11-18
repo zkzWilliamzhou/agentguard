@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentguard"
+dynamic = ["version"]
+description = "AI Agent Instruction File Health Check and Governance Tool - Zero-dependency CLI for ensuring AI coding agent instruction files are properly loaded"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["ai-agents", "agents-md", "claude-code", "cursor", "codex", "copilot", "gemini", "ai-instructions", "developer-tools", "security", "verification", "mcp", "model-context-protocol"]
+dependencies = []
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Documentation",
+    "Topic :: Security",
+    "Framework :: MCP",
+]
+
+[project.scripts]
+agentguard = "agentguard.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/agentguard/agentguard"
+Documentation = "https://github.com/agentguard/agentguard#readme"
+Repository = "https://github.com/agentguard/agentguard.git"
+Issues = "https://github.com/agentguard/agentguard/issues"
+
+[tool.setuptools]
+packages = ["agentguard", "agentguard.core", "agentguard.mcp", "agentguard.tests"]
+
+[tool.setuptools.dynamic]
+version = {attr = "agentguard.__version__"}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
