@@ -1,5 +1,7 @@
 # AgentGuard - AI Agent Instruction File Health Check
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 > **AgentGuard** is a zero-dependency CLI tool for ensuring your AI coding agent instruction files are properly loaded and healthy.
 
 ## Why AgentGuard?
@@ -20,7 +22,7 @@ AgentLoad applies these rules to your repository and tells you which instruction
 Python 3.9+ required. No third-party dependencies.
 
 ```bash
-pip install agentguard
+pip install "git+https://github.com/zkzWilliamzhou/agentguard.git"
 # or run directly from a checkout, no install needed:
 python3 -m agentguard .
 ```
